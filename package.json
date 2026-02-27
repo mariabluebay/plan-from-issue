@@ -1,0 +1,31 @@
+{
+  "name": "plan-from-issue",
+  "version": "1.0.0",
+  "description": "Generate implementation plans from GitHub issues using Claude AI",
+  "type": "module",
+  "main": "plan-from-issue.js",
+  "bin": {
+    "plan-from-issue": "plan-from-issue.js"
+  },
+  "scripts": {
+    "start": "node plan-from-issue.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "github",
+    "claude",
+    "ai",
+    "implementation-plan",
+    "issue-analysis"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.24.3",
+    "@octokit/rest": "^21.0.2"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
