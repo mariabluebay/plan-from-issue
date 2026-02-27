@@ -38,7 +38,7 @@ export GITHUB_REPOSITORY="owner/repo"
 ## 3️⃣ Run the Script
 
 ```bash
-node plan-from-issue-improved.js 1
+node plan-from-issue.js 1
 ```
 
 Replace `1` with any issue number.
@@ -73,7 +73,7 @@ Replace `1` with any issue number.
 Instead of setting `GITHUB_REPOSITORY`, pass repo info as arguments:
 
 ```bash
-node plan-from-issue-improved.js 5 facebook react
+node plan-from-issue.js 5 facebook react
 ```
 
 This analyzes issue #5 from the facebook/react repository.
