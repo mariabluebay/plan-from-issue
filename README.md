@@ -1,6 +1,17 @@
 # Quick Start Guide
 
-## 1️⃣ Get Your Tokens (Do This Once)
+## Installation
+
+**Install dependencies:**
+```bashgit 
+npm install @octokit/rest @anthropic-ai/sdk
+```
+**Make it executable (optional):**
+```bash
+chmod +x plan-from-issue.js
+```
+
+## Get Your Tokens (Do This Once)
 
 ### GitHub Token
 - Go to: https://github.com/settings/tokens
@@ -18,7 +29,7 @@
 
 ---
 
-## 2️⃣ Set Up Environment (Do This Once Per Terminal Session)
+## Set Up Environment (Do This Once Per Terminal Session)
 
 **Copy and paste these three lines into your terminal:**
 
@@ -35,7 +46,7 @@ export GITHUB_REPOSITORY="owner/repo"
 
 ---
 
-## 3️⃣ Run the Script
+## Run the Script
 
 ```bash
 node plan-from-issue.js 1
